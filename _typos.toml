@@ -1,6 +1,6 @@
 [files]
-# specs, telas e relatórios são escritos em pt-BR
-extend-exclude = ["specs/", "design/", "seguranca/"]
+# specs, telas e documentação são escritos em pt-BR
+extend-exclude = ["specs/", "design/", "docs/"]
 
 [default.extend-words]
 atual = "atual"

@@ -38,7 +38,7 @@ Produção: `docker compose -f compose.prod.yml up -d --build`
 - frontend/src/components/ — componentes compartilhados; ui/ = shadcn
 - specs/  — requisitos, design e tasks por feature. Congela depois de implementado.
 - design/ — telas HTML para aprovação. Quem implementa lê como especificação, não edita.
-- seguranca/ — relatórios de pentest local (`AAAA-MM-DD-<spec>.md`)
+- docs/seguranca/ — relatórios de pentest local (`AAAA-MM-DD-<spec>.md`)
 
 ## Convenções
 - Python: ruff, linha de 79 colunas, aspas simples, imports ordenados
